@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prem Raj - Data Analytics Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Prem Raj</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education-section">Education</a></li>
+                <li><a href="#certificates">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container" style="display: contents;">
+                <div class="hero-content">
+                    <h1>Hi, I'm Prem Raj<br><span class="gradient-text">Data Analyst</span></h1>
+                    <p class="subtitle">Transforming data into insights that drive business growth</p>
+                    <p class="hero-description">I'm an MCA student and aspiring data analyst passionate about uncovering patterns in data and building meaningful dashboards. I specialize in SQL, Python, Power BI, and Tableau to deliver actionable insights that solve real business problems.</p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <button onclick="downloadResume()" class="btn btn-secondary" style="border: none; cursor: pointer;" data-resume-url="/Resume.pdf">Download Resume</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- Profile photo moved to right side with professional square format -->
+                    <div class="profile-container-right">
+                        <div class="profile-frame">
+                            <img id="profilePhoto" class="profile-photo-square" src="./images/profile.jpeg" alt="Prem Raj Profile Photo">
+                        
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p><strong>Who I Am:</strong> I'm an MCA student with a strong passion for data analytics. I love transforming raw data into compelling stories that inform strategic decisions.</p>
+                    <div class="about-cards">
+                        <div class="about-card">
+                            <h3>🎓 Background</h3>
+                            <p>Currently pursuing Master of Computer Applications (MCA) with focus on data science and business intelligence.</p>
+                        </div>
+                        <div class="about-card">
+                            <h3>🎯 Passion</h3>
+                            <p>I love using data to uncover patterns, build interactive dashboards, and provide meaningful insights that drive business growth.</p>
+                        </div>
+                        <div class="about-card">
+                            <h3>🚀 Goal</h3>
+                            <p>To become a trusted data analyst who helps organizations make data-driven decisions and unlock their full potential.</p>
+                        </div>
+                    </div>
+                    <div class="about-cta">
+                        <a href="https://linkedin.com/in/prem-raj237" target="_blank" class="btn btn-primary">Connect on LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education Section -->
+ <section class="education-section" id="education-section">
+<div class="education-section">
+        <section class="education-section">
+            <div class="section-header">
+                <h1>Education</h1>
+                <p>My academic journey from secondary school to postgraduate studies</p>
+            </div>
+
+            <div class="education-timeline">
+                <!-- 10th Standard -->
+                <div class="education-item">
+                    <div class="item-marker"></div>
+                    <div class="item-content">
+                        <div class="degree-badge">10th Standard</div>
+                        <h3>Secondary Education</h3>
+                        <p class="school-name">B R B H/S Krishnabag Babhanauli, Bhojpur</p>
+                        <p class="year"><strong>2018</strong></p>
+                        <p class="grade">Grade: 6.0 / 10</p>
+                    </div>
+                </div>
+
+                <!-- 12th Standard -->
+                <div class="education-item">
+                    <div class="item-marker"></div>
+                    <div class="item-content">
+                        <div class="degree-badge">12th Standard</div>
+                        <h3>Higher Secondary Education</h3>
+                        <p class="school-name">B R B H/S Krishnabag Babhanauli, Bhojpur</p>
+                        <p class="year"><strong>2018-2020</strong></p>
+                        <p class="grade">Grade: 7.2 / 10</p>
+                    </div>
+                </div>
+
+                <!-- Bachelor's -->
+                <div class="education-item">
+                    <div class="item-marker"></div>
+                    <div class="item-content">
+                        <div class="degree-badge">Bachelor's Degree</div>
+                        <h3>Bachelor's of Computer Application</h3>
+                        <p class="school-name">International School of Management</p>
+                        <p class="year"><strong>2022-2025</strong></p>
+                        <p class="grade">CGPA: 8.1 / 10</p>                    </div>
+                </div>
+
+                <!-- Master's -->
+                <div class="education-item">
+                    <div class="item-marker"></div>
+                    <div class="item-content">
+                        <div class="degree-badge">Master's Degree</div>
+                        <h3>Master's of Computer Application</h3>
+                        <p class="school-name">Lovely Professional University</p>
+                        <p class="year">2025 - 2027</p>
+                        <p class="grade">CGPA: N/A</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+ </section>
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Skills & Tools</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>📊 Data Visualization</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Power BI</span>
+                            <span class="skill-tag">Tableau</span>
+                            <span class="skill-tag">Excel</span>
+                            <span class="skill-tag">Matplotlib</span>
+                            <span class="skill-tag">Seaborn</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>🗄️ Databases</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">SQL Server</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>🐍 Programming Languages</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">R</span>
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">C++</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>📚 Libraries & Tools</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
+                            <!-- <span class="skill-tag">Plotly</span>
+                            <span class="skill-tag">Excel Add-ins</span> -->
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>🎯 Soft Skills</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Problem-Solving</span>
+                            <span class="skill-tag">Communication</span>
+                            <span class="skill-tag">Data Storytelling</span>
+                            <span class="skill-tag">Team Collaboration</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>📈 Analytics Expertise</h3>
+                        <div class="skill-items">
+                            <!-- <span class="skill-tag">A/B Testing</span> -->
+                            <span class="skill-tag">Dashboard Design</span>
+                            <span class="skill-tag">Statistical Analysis</span>
+                            <!-- <span class="skill-tag">Business Intelligence</span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <!-- Added multi-image gallery container for showing progression/transformation -->
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img class="project-image-url" src="./images/p1.1.jpeg" alt="Before - Raw Data">
+                                <img class="project-image-url" src="./images/p1.2.jpeg" alt="After - Dashboard">
+                            </div>
+                            <div class="gallery-dots">
+                                <span class="dot active" onclick="showImage(this, 0)"></span>
+                                <span class="dot" onclick="showImage(this, 1)"></span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Sales Dashboard in Power BI</h3>
+                            <p><strong>Problem:</strong> Sales team couldn't track regional performance in real-time.<br><strong>Solution:</strong> Built an interactive Power BI dashboard with regional filters and KPI tracking.</p>
+                            <div class="project-tags">
+                                <span class="tag">Excel</span>
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img class="project-image-url" src="./images/p2.1.jpeg" alt="Before - Raw Data">
+                                <img class="project-image-url" src="./images/p2.2.jpeg" alt="After - Segmentation">
+                            </div>
+                            <div class="gallery-dots">
+                                <span class="dot active" onclick="showImage(this, 0)"></span>
+                                <span class="dot" onclick="showImage(this, 1)"></span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Project: SkillSphere — Learn Anywhere, Anytime</h3>
+                            <p><strong>Problem:</strong> Learners struggle to find free, reliable study resources and a platform to share local skills.<br><strong>Solution:</strong> SkillSphere is an interactive learning platform where users can share and learn local skills online. It provides free, accessible, and high-quality educational resources for students and learners. Built using React, Node.js, Express, and MongoDB, the platform allows users to explore popular topics, download study materials, and connect with others to exchange skills. The goal is to make learning easy, collaborative, and available anytime, anywhere.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        
+        <!-- Certificates & Achievements Section -->
+        <section class="certificates" id="certificates">
+            <div class="container">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <div class="certificates-grid">
+                    <div class="cert-card">
+                        <div class="cert-image-container">
+                            <img class="cert-image" src="./images/IBM.jpeg" alt="Google Data Analytics Certificate" onclick="updateCertImage(this)">
+                        </div>
+                        <div class="cert-icon">🐍</div>
+                        <h3>Data Analytics with python (IBM)</h3>
+                        <p>Professional Certificate in Data Analytics demonstrating proficiency in spreadsheets, SQL, and data visualization.</p>
+                        <span class="cert-year">2025</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image-container">
+                            <img class="cert-image" src="./images/codec.jpeg" alt="Tableau Desktop Specialist Certificate" onclick="updateCertImage(this)">
+                        </div>
+                        <div class="cert-icon">📊</div>
+                        <h3>Data Science Internship Offer – Codec Technologies</h3>
+                        <p>Grateful to receive an offer from Codec Technologies as a Data Science Intern, where I’ll gain hands-on experience in data analysis, visualization, and machine learning applications.</p>
+                        <span class="cert-year">2025</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image-container">
+                            <img class="cert-image" src="./images/hackathon.jpeg" alt="Python for Data Science Certificate" onclick="updateCertImage(this)">
+                        </div>
+                        <div class="cert-icon">📜</div>
+                        <h3>HackManthan 2025 – Certificate of Participation</h3>
+                        <p>Took part in HackManthan 2025 Hackathon at LPU, organized by EventEye and GeeksforGeeks, where I worked on innovative ideas and collaborated with peers to build real-world solutions under time constraints.</p>
+                        <span class="cert-year">2025</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image-container">
+                            <img class="cert-image" src="./images/power bi.jpg" alt="Power BI Fundamentals Certificate" onclick="updateCertImage(this)">
+                        </div>
+                        <div class="cert-icon">⭐</div>
+                        <h3>30-Day Power BI Micro Course – Certificate of Completion</h3>
+                        <p>Successfully completed the 30-Day Power BI Micro Course conducted by Skill Course E-Learning Platform (ISO 9001:2015 Certified) under the guidance of Instructor Satish Dhawale. This course helped me build strong skills in data visualization, dashboards, and business intelligence using Microsoft Power BI.</p>
+                        <span class="cert-year">2024</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <h2>Let's Connect</h2>
+                    <p>Have a data analytics project or opportunity? I'd love to discuss how I can help transform your data into actionable insights.</p>
+                    <br>
+                    <div class="contact-links">
+                        <a href="insightbyprem@gmail.com" class="contact-card">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <h3>Email</h3>
+                                <!-- <p>insightbyprem@gmail.com</p> -->
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/prem-raj237" target="_blank" class="contact-card">
+                            <span class="contact-icon">💼</span>
+                            <div>
+                                <h3>LinkedIn</h3>
+                                <!-- <p>linkedin.com/in/premraj</p> -->
+                            </div>
+                        </a>
+                        <a href="https://github.com/premraj" target="_blank" class="contact-card">
+                            <span class="contact-icon">💻</span>
+                            <div>
+                                <h3>GitHub</h3>
+                                <!-- <p>github.com/premraj</p> -->
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h3>Or send me a message</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Project Type</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select project type...</option>
+                                    <option value="dashboard">Dashboard Development</option>
+                                    <option value="analysis">Data Analysis</option>
+                                    <option value="consulting">Consulting</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://linkedin.com/in/prem-raj237" target="_blank" title="LinkedIn">LinkedIn</a>
+                <a href="https://github.com/premraj" target="_blank" title="GitHub">GitHub</a>
+                <a href="insightbyprem@gmail.com" title="Email">Email</a>
+            </div>
+            <p>&copy; 2025 Prem Raj - Data Analytics Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
