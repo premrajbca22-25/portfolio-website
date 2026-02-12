@@ -192,38 +192,29 @@ document.addEventListener("DOMContentLoaded", () => {
 })
 
 function downloadResume() {
-  const resumeBtn = document.querySelector("/Resume.docx")
-  const resumeUrl = resumeBtn.getAttribute("/Resume.docx")
-
-  if (!resumeUrl || resumeUrl === "/Resume.docx") {
-    alert("Please add your resume PDF URL to the HTML button element (data-resume-url attribute)")
-    return
-  }
+  const resumeUrl = "./resume.pdf"; 
 
   fetch(resumeUrl)
-    .then((response) => response.blob())
+    .then((response) => {
+      if (!response.ok) throw new Error("Resume file not found");
+      return response.blob();
+    })
     .then((blob) => {
-      const url = window.URL.createObjectURL(blob)
-      const link = document.createElement("a")
-      link.href = url
-      link.download = "/Resume.docx"
-      document.body.appendChild(link)
-      link.click()
-      document.body.removeChild(link)
-      window.URL.revokeObjectURL(url)
+      const url = window.URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Prem_Raj_Resume.pdf"; 
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      window.URL.revokeObjectURL(url);
     })
     .catch((error) => {
-      console.error("[v0] Download failed:", error)
-      // Fallback: try direct download if fetch fails
-      const link = document.createElement("a")
-      link.href = resumeUrl
-      link.download = "/Resume.docx"
-      link.target = "_blank"
-      document.body.appendChild(link)
-      link.click()
-      document.body.removeChild(link)
-    })
+      console.error("Download failed:", error);
+      alert("Resume file not found. Please make sure resume.pdf is in the same folder as index.html");
+    });
 }
+
 
 document.querySelectorAll(".project-image-container").forEach((container, index) => {
   container.addEventListener("click", function () {
