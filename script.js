@@ -280,3 +280,31 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             });
         });
+        // sending mail via nodemailer
+        document.getElementById("contact-form")
+        .addEventListener("submit", async function (e) {
+  e.preventDefault();
+
+  const data = {
+    name: document.querySelector("input[name='name']").value,
+    email: document.querySelector("input[name='email']").value,
+    projectType: document.querySelector("select[name='projectType']").value,
+    message: document.querySelector("textarea[name='message']").value,
+  };
+
+  try {
+    const response = await fetch("/api/sendEmail", {
+      method: "POST",   // 🔥 IMPORTANT
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(data),
+    });
+
+    const result = await response.json();
+    alert(result.message);
+
+  } catch (error) {
+    alert("Something went wrong");
+  }
+});
